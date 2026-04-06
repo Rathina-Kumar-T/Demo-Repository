@@ -1,4 +1,5 @@
-P {
-    background-color: darkgrey;
+body {
+    background-color: rgb(191, 207, 249);
     text-decoration: wavy;
+    text-align: center;
 }
